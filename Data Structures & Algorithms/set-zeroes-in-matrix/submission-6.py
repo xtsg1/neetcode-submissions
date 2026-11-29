@@ -1,3 +1,4 @@
+# YELLOW 2026-11-29 | hint: typo spotted (rows.add twice) | O(m+n) space, follow-up wants O(1) | redo ~Dec 3
 
 # QUESTION
 # must be in-place
