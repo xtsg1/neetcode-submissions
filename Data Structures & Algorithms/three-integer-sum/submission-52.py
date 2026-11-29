@@ -1,3 +1,4 @@
+# YELLOW 2026-11-29 | hint: pointed at y = nums[i] (should be j) | O(n^2) right | redo ~Dec 3
 # rep nov 29
 
 # QUESTION
