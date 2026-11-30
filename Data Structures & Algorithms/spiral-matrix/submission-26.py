@@ -1,3 +1,4 @@
+# YELLOW 2026-11-30 | hints: row/col indexing, negative bounds | redo ~Dec 4
 # attempt 2
 
 # APPROACH
