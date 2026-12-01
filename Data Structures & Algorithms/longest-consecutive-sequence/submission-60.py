@@ -1,3 +1,4 @@
+# GREEN 2026-12-01 | 7-day review, alone, first submit, 12:36 | next ~Dec 22
 # rep dec 1
 
 # APPROACH
