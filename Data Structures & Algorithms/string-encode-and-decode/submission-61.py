@@ -1,3 +1,4 @@
+# GREEN 2026-11-30 | 7-day review, ~9 min | next ~Dec 21
 
 class Solution:
 
