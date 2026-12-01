@@ -1,3 +1,4 @@
+# GREEN 2026-12-01 | 7-day review, 13 min | next ~Dec 22
 # Definition for singly-linked list.
 # class ListNode:
 #     def __init__(self, val=0, next=None):
