@@ -1,3 +1,4 @@
+# RED 2026-12-02 | solved after rewatching the video | redo ~Dec 4
 # rep dec 2
 
 # APPROACH
