@@ -1,3 +1,4 @@
+# GREEN 2026-12-02 | review, first try, 7:26 | next ~Dec 23
 # rep dec 2
 
 
