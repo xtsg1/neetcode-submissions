@@ -1,3 +1,4 @@
+# GREEN 2026-12-04 | 7-day review, alone, 4:04 | next ~Dec 25
 # Definition for a binary tree node.
 # class TreeNode:
 #     def __init__(self, val=0, left=None, right=None):
