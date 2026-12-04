@@ -1,3 +1,4 @@
+# RED 2026-12-03 | O(1) idea own; (0,0) fix given (first_row flag, row 0 last) | redo ~Dec 5
 #rep dec 3
 
 # APPROACH
