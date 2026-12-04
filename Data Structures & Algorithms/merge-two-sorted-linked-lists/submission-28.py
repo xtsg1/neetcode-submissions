@@ -1,3 +1,4 @@
+# GREEN 2026-12-03 | 7-day review, 6:36, alone, first submit; cur.next = list1 or list2, returns head.next (both Nov 18 nits fixed) | complexity: O(n+m) time, O(1) space (relinks nodes, only the dummy is new), not O(n) | next ~Dec 24
 # Definition for singly-linked list.
 # class ListNode:
 #     def __init__(self, val=0, next=None):
