@@ -1,3 +1,4 @@
+# YELLOW 2026-12-05 | hint: trace a 2x3 (column loop used len(matrix)) | redo ~Dec 9
 
 # APPROACH
 # check every element
