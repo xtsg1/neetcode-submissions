@@ -1,3 +1,4 @@
+# GREEN 2026-12-05 | alone, first submit, 4:51 | next ~Dec 26
 # rep dec 5
 
 # ATTEMPT
