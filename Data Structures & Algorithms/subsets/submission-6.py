@@ -1,3 +1,4 @@
+# SEEN 2026-12-06 | video + shape hints, copy-at-leaf explained | cold redo ~Dec 8
 # first attempt
 
 # APPROACH
