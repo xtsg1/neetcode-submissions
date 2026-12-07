@@ -1,3 +1,4 @@
+# YELLOW 2026-12-07 | first sight, 24:18, first submit | hints: for loop exists; one branch per remaining number, same question on a smaller list | O(n * n!) time, O(n) space besides output | redo ~Dec 11
 # first attempt
 
 # APPROACH
