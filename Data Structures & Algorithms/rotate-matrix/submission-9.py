@@ -1,3 +1,4 @@
+# GREEN 2026-12-07 | 21-day review, cold, alone, 7:40 | O(m*n) = O(n^2) for a square grid, O(1) space | passed the 21-day check, retired until the cold sweep
 # rep dec 7
 
 # APPROACH
