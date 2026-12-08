@@ -1,3 +1,4 @@
+# GREEN 2026-12-08 | 7-day review, cold, alone, 8:49, first submit | O(1) time, O(1) space | next: 21-day check
 # rep dec 8
 
 # APPROACH
