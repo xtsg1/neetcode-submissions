@@ -1,3 +1,4 @@
+# GREEN 2026-12-08 | cold, alone, ~10 min, first submit | O(n^2) time, O(n) extra space | next: 7-day check
 # pls no not again
 
 # trick is x + y = -z
