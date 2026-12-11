@@ -1,3 +1,4 @@
+# GREEN 2026-12-11 | alone, in-place marks = O(1) extra space | retired until cold sweep
 # rep dec 11
 
 # APPROACH
