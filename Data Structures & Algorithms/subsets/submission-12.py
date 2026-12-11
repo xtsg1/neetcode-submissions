@@ -1,3 +1,4 @@
+# YELLOW 2026-12-10 | hint: both branches pass i+1 (each call has its own i) | redo ~Dec 14
 # rep dec 10
 
 # APPROACH
