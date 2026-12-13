@@ -1,4 +1,3 @@
-# GREEN 2026-12-13 | exam warm-up: two pointers named, O(n)/O(1), 4:26 alone | no redo
 # exam
 
 # APPROACH
