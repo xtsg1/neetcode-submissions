@@ -1,3 +1,4 @@
+# RED 2026-12-14 | exam: backtracking, not solved in 25 min; end-of-list stop, sort + skip-duplicates given after
 # exam
 
 # APPROACH
