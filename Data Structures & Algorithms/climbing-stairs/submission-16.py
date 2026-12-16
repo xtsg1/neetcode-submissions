@@ -1,3 +1,4 @@
+# RED 2026-12-15 | learning rep: approach walked through, loop written alone, 3 fixes given | cold check ~Dec 17
 
 
 
