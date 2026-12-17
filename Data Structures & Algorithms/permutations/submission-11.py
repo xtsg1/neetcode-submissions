@@ -1,3 +1,4 @@
+# YELLOW 2026-12-17 | hints: decision = which number fills the next spot; loop over a copy | redo ~Dec 21
 # rep dec 17
 
 # APPROACH
