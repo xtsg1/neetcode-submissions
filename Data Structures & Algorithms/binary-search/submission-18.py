@@ -1,3 +1,4 @@
+# YELLOW 2026-12-18 | hint: while condition (l <= r) | redo ~Dec 22
 # rep dec 18
 
 # APPROACH
