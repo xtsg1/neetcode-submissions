@@ -1,3 +1,4 @@
+# YELLOW 2026-12-20 | hint: while l <= r, l ends at the insert spot | redo ~Dec 24
 # first attempt
 
 # APPROACH
